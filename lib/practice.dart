@@ -9,44 +9,87 @@ class Practice extends StatelessWidget {
     return Scaffold( 
       body: Column(
       children: [
-        Row(
-          children: [
-            Container(
-              height: 100,
-              width: 100,
-              decoration: BoxDecoration(
-                color:Colors.orange
-              ),
+        Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: Row(
+              children: [
+                // #block 1
+                Container(
+                  height: 100,
+                  width: 50,
+                  decoration: BoxDecoration(
+                    color: Colors.red
+                  ),
+                ),
+                // block 2
+                Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 50,
+                        width: 100
+                        ,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 50,
+                        width: 100,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                // block 3
+                Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 50,
+                        width: 50
+                        ,
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(50),
+                          color: Colors.yellow
+                        ),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 50,
+                        width: 50,
+                        decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(50),
+                            color: Colors.yellow
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                // block 4
+                Container(
+                  height: 100,
+                  width: 50,
+                  decoration: BoxDecoration(
+                      color: Colors.purple
+                  ),
+                ),
+              ],
             ),
-            Container(
-
-            )
-          ],
+          ),
         ),
-        Row(
-          children: [
-            Container(
-              height: 100,
-              width: 100,
-              decoration: BoxDecoration(
-                  color:Colors.white
-              ),
 
-            )
-          ],
-        ),
-        Row(
-          children: [
-            Container(
-              height: 100,
-              width: 100,
-              decoration: BoxDecoration(
-                  color:Colors.green
-              ),
-
-            )
-          ],
-        ),
 
 
 
